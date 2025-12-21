@@ -1,0 +1,28 @@
+<script type="text/javascript">
+    RED.nodes.registerType('is-online-check', {
+        category: 'function',
+        color: '#a6bbcf',
+        defaults: {
+            name: { value: "" }
+        },
+        inputs: 1,
+        outputs: 1,
+        icon: "white-globe.png",
+        label: function() {
+            return this.name || "is-online-check";
+        }
+    });
+</script>
+
+<script type="text/html" data-template-name="is-online-check">
+    <div class="form-row">
+        <label for="node-input-name"><i class="fa fa-tag"></i> Name</label>
+        <input type="text" id="node-input-name" placeholder="Name">
+    </div>
+</script>
+
+<script type="text/html" data-help-name="is-online-check">
+    <p>Checks for internet connectivity.</p>
+    <p>If <b>is-online</b> returns <code>true</code>, the message is passed to the output. 
+       Otherwise, <code>null</code> is returned (the flow stops).</p>
+</script>
